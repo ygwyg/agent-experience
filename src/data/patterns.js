@@ -1381,6 +1381,12 @@ export const patterns = [
           "Sits in front of model API calls providing caching, rate limiting, cost tracking, and model fallbacks. One endpoint for observability across all your agent's LLM calls.",
         url: "https://developers.cloudflare.com/ai-gateway/",
       },
+      {
+        name: "Sentry",
+        description:
+          "Performance and error monitoring with traces, logs, and session replay. AI Agent and MCP monitoring track LLM performance and cost.",
+        url: "https://sentry.io",
+      },
     ],
     links: [
       {
@@ -1391,6 +1397,11 @@ export const patterns = [
       {
         label: "Braintrust: AI Evaluation",
         url: "https://braintrust.dev",
+        type: "tool",
+      },
+      {
+        label: "Sentry: AI Agent and MCP Monitoring",
+        url: "https://docs.sentry.io/ai/monitoring/",
         type: "tool",
       },
     ],
